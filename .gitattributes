@@ -1,0 +1,8 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Binary assets used by docs / model downloads
+*.png binary
+*.onnx binary
+*.wav binary
+*.tar.bz2 binary

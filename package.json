@@ -1,0 +1,52 @@
+{
+  "name": "@local/dsh-voice-wake",
+  "version": "0.1.2",
+  "private": true,
+  "type": "module",
+  "description": "Windows 本地语音唤醒输入插件：KWS 唤醒词 + SenseVoice 识别，自动发送到 DeepSeek Harness 当前会话。",
+  "license": "Apache-2.0",
+  "author": "wusi321",
+  "homepage": "https://github.com/wusi321/dsh-voice-wake#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wusi321/dsh-voice-wake.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wusi321/dsh-voice-wake/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "voice",
+    "wake-word",
+    "kws",
+    "sherpa-onnx",
+    "speech-recognition",
+    "sensevoice"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "voice/wake.py"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

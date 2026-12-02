@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "语音唤醒",
+    "description": "喊「deepseekharness」或「大肥鱼」唤醒，本机识别后自动发送到当前会话；自带模型下载与声纹录入。"
+  }
+}

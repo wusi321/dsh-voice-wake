@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Voice Wake",
+    "description": "Wake with “deepseekharness” or “大肥鱼”, transcribe locally, and send the text into the current session. Ships its own model download and voice enrollment."
+  }
+}
